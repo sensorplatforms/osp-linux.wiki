@@ -14,6 +14,7 @@ This project follows gerrithub workflow for submitting the changes.For more info
 Repositories shall be cloned using "git clone ssh://<username>@review.gerrithub.io:29418/sensorplatforms/osp-linux && scp -p -P 29418 <username>@review.gerrithub.io:hooks/commit-msg osp-linux/.git/hooks/".
 
 
+
 ## Review Permission
 On Gerrithub hub, there is a group created called "osp-reviewers" who has got rights to do "+2" so that developers can merge the changes.
 
