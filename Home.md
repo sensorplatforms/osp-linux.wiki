@@ -3,7 +3,7 @@ Welcome to the osp-linux wiki!
 
 ## How to access?
 This project is available both on github and gerrithub.
-GITHub link:
+GITHub link: https://github.com/sensorplatforms/osp-linux
 Gerrithub Link: https://review.gerrithub.io/#/admin/projects/sensorplatforms/osp-linux
 
 
